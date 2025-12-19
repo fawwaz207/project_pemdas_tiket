@@ -1,0 +1,73 @@
+{
+    "saldo": 4980000,
+    "riwayat_tiket": [
+        {
+            "judul": "Interstellar",
+            "studio": "Studio 2",
+            "jam": "18:30",
+            "kursi": [
+                "C5",
+                "C6"
+            ],
+            "total": 70000,
+            "waktu": "2025-12-10T02:22:30.130688"
+        },
+        {
+            "judul": "The Dark Knight",
+            "studio": "Studio 1",
+            "jam": "20:00",
+            "kursi": [
+                "A3",
+                "A4"
+            ],
+            "total": 70000,
+            "waktu": "2025-12-18T04:34:04.822577"
+        }
+    ],
+    "kursi_terisi": {
+        "Interstellar|Studio 2|18:30": [
+            "C5",
+            "C6"
+        ],
+        "The Dark Knight|Studio 1|20:00": [
+            "A3",
+            "A4"
+        ]
+    },
+    "films": [
+        {
+            "id": 1,
+            "judul": "Interstellar",
+            "deskripsi": "Sci-fi epic. Di saat Bumi perlahan kehilangan harapan akibat gagal panen dan bencana alam, seorang mantan pilot NASA bernama Cooper dipercaya memimpin misi berbahaya ke luar angkasa. Melalui sebuah lubang cacing misterius, ia dan timnya menjelajahi planet-planet asing demi menemukan rumah baru bagi umat manusia. Perjalanan ini bukan sekadar melawan kerasnya alam semesta, tetapi juga melawan waktu—di mana satu jam bisa berarti bertahun-tahun di Bumi. Di balik ketegangan dan keindahan luar angkasa, Cooper harus menghadapi pengorbanan terbesar: meninggalkan orang yang paling ia cintai.Interstellar menyajikan petualangan luar angkasa yang epik, penuh emosi, dan membuat penonton bertanya: seberapa jauh manusia rela pergi demi masa depan dan cinta? 🌌🚀",
+            "poster": "posters/film1.jpeg"
+        },
+        {
+            "id": 2,
+            "judul": "The Dark Knight",
+            "deskripsi": "Action/Crime.Ketika kejahatan di Gotham semakin tak terkendali, Batman muncul sebagai simbol harapan bagi warga kota. Namun segalanya berubah saat seorang kriminal jenius misterius bernama Joker muncul dengan rencana kacau yang tak hanya mengancam kota, tetapi juga menguji batas moral Batman.Joker tidak menginginkan uang atau kekuasaan—ia ingin membuktikan bahwa setiap orang bisa jatuh ke dalam kekacauan. Dalam permainan psikologis yang penuh teror, Batman harus menghadapi pilihan-pilihan mustahil, kehilangan orang-orang terdekat, dan dilema antara keadilan dan balas dendam. ",
+            "poster": "posters/film2.jpeg"
+        },
+        {
+            "id": 3,
+            "judul": "Avatar 3D",
+            "deskripsi": "Fantasy/Sci-fi. Di planet asing Pandora, seorang mantan marinir lumpuh bernama Jake Sully mendapatkan kesempatan kedua melalui tubuh Avatar, makhluk hasil rekayasa yang menyerupai suku asli Na’vi. Awalnya ditugaskan untuk membantu manusia mengeksploitasi sumber daya Pandora, Jake justru mulai memahami kehidupan, budaya, dan hubungan mendalam Na’vi dengan alam.Saat konflik antara manusia dan penduduk asli semakin memanas, Jake harus memilih antara kesetiaan pada asalnya atau melindungi dunia baru yang telah memberinya arti hidup.",
+            "poster": "posters/film3.jpeg"
+        },
+        {
+            "id": 4,
+            "judul": "Titanic",
+            "deskripsi": "Drama/Romance. Di atas kapal mewah RMS Titanic yang berlayar dalam pelayaran perdananya, Jack, seorang seniman miskin, bertemu dengan Rose, wanita muda dari keluarga kaya yang terjebak dalam kehidupan yang tidak ia inginkan. Pertemuan mereka menumbuhkan cinta yang indah di tengah kemewahan kapal.Namun kebahagiaan itu berubah menjadi tragedi ketika Titanic menabrak gunung es. Di tengah kepanikan dan perjuangan hidup, cinta Jack dan Rose diuji oleh pengorbanan, keberanian, dan takdir.",
+            "poster": "posters/film4.jpeg"
+        }
+    ],
+    "next_film_id": 5,
+    "theme": {
+        "primary": "#800000",
+        "accent": "#FFD700",
+        "bg": "#000000",
+        "card": "#FFFFFF",
+        "sold": "#4D0000",
+        "available": "#FFFFFF",
+        "selected": "#FFD700"
+    }
+}
